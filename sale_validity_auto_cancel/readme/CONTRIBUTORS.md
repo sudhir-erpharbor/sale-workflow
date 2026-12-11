@@ -6,3 +6,5 @@
 - ACSONE SA/NV (https://acsone.eu)
   - Alexis Anthonissen \<<alexis.anthonissen@acsone.eu>\>
   - Stéphane Mangin \<<stephane.mangin@acsone.eu>\>
+- Sudhir Arya \<<sudhir@erpharbor.com>\>
+  
